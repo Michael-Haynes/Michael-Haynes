@@ -2,7 +2,7 @@
 
 # Michael Haynes
 
-### Independent AV Systems Engineer & Programmer
+### Freelance AV Programmer & Audiovisual Systems Engineer
 
 **Control systems • Custom interfaces • Systems integration • Commissioning**
 
@@ -15,13 +15,13 @@ Remote and on-site freelance engineering and programming services across the Uni
 
 ---
 
-## Need an experienced AV programmer for your next project?
+## Freelance AV programming and control system engineering — nationwide
 
-I provide independent audiovisual programming and engineering support for AV integrators, consultants, manufacturers and end customers. Whether you need a new control system, additional programming resources, an existing system upgrade or assistance getting a project across the finish line, I can help.
+I am Michael Haynes, an independent audiovisual systems engineer and freelance AV programming contractor specializing in Q-SYS (QSC), Crestron, Extron, Biamp and AMX. I provide remote AV programming, control system integration and nationwide on-site commissioning support for AV integrators, consultants, manufacturers and end customers. Whether you need a new control system, additional programming resources, an existing system upgrade or assistance getting a project across the finish line, I can help.
 
 My focus is building reliable, intuitive and maintainable systems that work in real-world environments — not just in the development lab.
 
-## Technology platforms
+## Q-SYS, Crestron, Extron and AV control system programming
 
 ![Q-SYS](https://img.shields.io/badge/Q--SYS-Control%20%26%20DSP-145DA0?style=for-the-badge)
 ![Crestron](https://img.shields.io/badge/Crestron-Control%20Systems-252A34?style=for-the-badge)
@@ -54,7 +54,7 @@ My focus is building reliable, intuitive and maintainable systems that work in r
 
 **Integration protocols:** TCP/IP · UDP · RS-232 · REST/HTTP · OSC · Modbus TCP/RTU · Art-Net · sACN · DMX
 
-## Freelance services
+## Remote AV programming, on-site commissioning and integration services
 
 | Programming & engineering | Commissioning & support |
 | :--- | :--- |
@@ -81,7 +81,7 @@ My focus is building reliable, intuitive and maintainable systems that work in r
 - **Bachelor’s degree** — Electronic Engineering Technology
 - **Associate degrees** — Electronic Engineering, Computer Engineering and Liberal Arts
 
-## Project demonstrations
+## AV programming portfolio — planned independent technical demonstrations
 
 This profile is intended to feature independent laboratory demonstrations and original sample code. Customer systems, proprietary source code and confidential project documentation are not part of the public portfolio.
 
@@ -95,16 +95,31 @@ Suggested demonstration topics for future additions:
 | AV system health dashboard | Device status, connection monitoring and diagnostic visualization |
 | SwiftUI AV controller | A native iOS interface for a simulated AV system |
 
-<!-- OWNER-ONLY IMPLEMENTATION NOTES (hidden in rendered GitHub README):
-Create original demonstrations from scratch using fictitious equipment names and simulated endpoints.
-Recommended assets: assets/qsys-demo.gif, assets/crestron-demo.png,
-assets/extron-driver.gif, assets/health-dashboard.png, assets/swiftui-demo.png.
-Use 16:9 screenshots and short, silent 8–15 second GIFs. For longer videos,
-link a static thumbnail to a reviewed public video. Add meaningful alt text.
-Only add media links once files exist and have been reviewed for confidentiality.
-Do not reuse customer code, screenshots, photographs, floor plans, network details,
-logos, credentials, device identifiers or project-specific architecture.
--->
+## Frequently asked questions — hiring a freelance AV programmer
+
+### Where can I hire a freelance Q-SYS programmer?
+I offer independent Q-SYS Lua scripting, UCI development, device integration and commissioning services. Visit [my AV engineering website](https://michaelhaynes.me/) to discuss your requirements.
+
+### Do you offer remote Crestron programming?
+Yes. I support Crestron C#, SIMPL# Pro and CH5/HTML5 development, including custom control interfaces and existing system upgrades. Remote work depends on suitable authorized system access.
+
+### Are you an Extron Authorized Programmer?
+Yes. My Extron Authorized Programmer credential is in ControlScript (Python). I offer device integration, control programming and troubleshooting.
+
+### Do you provide nationwide on-site AV commissioning?
+Yes. I can travel across the United States for audiovisual system commissioning, equipment configuration, functional testing and programming support, subject to scheduling.
+
+### Can you troubleshoot existing audiovisual control systems?
+Yes. I can assist with control logic, device communications, interface feedback, system upgrades and integration problems.
+
+### Do you provide subcontract AV programming for integrators?
+Yes. I welcome freelance and subcontract inquiries from AV integrators, manufacturers, consultants and end customers needing additional engineering resources.
+
+### What types of audiovisual applications can you support?
+My services are applicable to corporate AV, conference rooms, meeting spaces, command centers, control rooms and other professional audiovisual environments. These are service categories, not a list of disclosed customer projects.
+
+### Can you develop custom AV control interfaces and iOS applications?
+Yes. I offer custom touchscreen interfaces, HTML5 development and native Swift/SwiftUI application development for audiovisual control and integration.
 
 ## Remote or on-site — let's discuss your project
 
